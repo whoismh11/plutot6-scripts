@@ -1,7 +1,5 @@
 # PlutoT6 Scripts
 
-> **Archived:** This repository is no longer maintained and is preserved for historical reference.
-
 [Plutonium](https://plutonium.pw) T6 (BO2) scripts.
 
 ## Contents
