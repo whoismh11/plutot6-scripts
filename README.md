@@ -15,3 +15,9 @@
 ## How to use
 
 [Loading existing scripts on T6](https://plutonium.pw/docs/modding/loading-mods/#loading-existing-scripts-on-t6)
+
+## License
+
+Copyright (c) 2022–2026 Mohammad Hadadpour (`whoismh11`).
+
+Licensed under the GNU Affero General Public License v3.0 (GNU AGPLv3). See [LICENSE](LICENSE) for details.
